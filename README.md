@@ -16,21 +16,18 @@ exactly what changed.
 
 ## Quick start
 
-```bash
-# 1) add the repo as a skill source (tap)
-hermes skills tap add borealBytes/zh-thinking-bench
-
-# 2) install the skill
-hermes skills install borealBytes/zh-thinking-bench/zh-thinking-bench
-```
-
-Or without taps, straight from the raw file (SKILL.md only — use the tap form to also
-fetch `scripts/`):
+Clone and copy — the whole skill is two files:
 
 ```bash
 git clone https://github.com/borealBytes/zh-thinking-bench
 cp -r zh-thinking-bench/zh-thinking-bench ~/.hermes/skills/
 ```
+
+That's it. No pip installs, no config. (If you'd rather have Hermes track updates from
+this repo, the same skill is also mirrored on the skills.sh hub and reachable via a
+tap: `hermes skills tap add borealBytes/zh-thinking-bench && hermes skills install
+skills-sh/borealBytes/zh-thinking-bench/zh-thinking-bench` — optional convenience,
+GitHub remains the source of truth.)
 
 Then just talk to Hermes:
 
